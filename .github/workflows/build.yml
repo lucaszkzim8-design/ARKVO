@@ -1,3 +1,4 @@
+
 name: Build ARKVO APK
 
 on:
@@ -22,10 +23,10 @@ jobs:
         with:
           node-version: '20'
 
-      - name: Instalar Capacitor
+      - name: Instalar dependências
         run: |
           npm init -y
-          npm install @capacitor/core @capacitor/cli @capacitor/android
+          npm install @capacitor/core@6 @capacitor/cli@6 @capacitor/android@6
 
       - name: Preparar aplicativo
         run: |
